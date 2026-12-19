@@ -1,127 +1,47 @@
-<div align="center">
+<h1 align="center">David Navarro</h1>
 
-# David Navarro
+<img src="assets/profile-banner.png" alt="Android engineering, software architecture and applied AI" width="100%">
 
-### Senior Android Engineer · Kotlin · Jetpack Compose · KMP
+<p align="center">
+  <a href="https://deiivid.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/david-navarro-moreno/">LinkedIn</a> ·
+  <a href="https://medium.com/@davidnavarrom3">Technical writing</a>
+</p>
 
-I build maintainable mobile products and **AI-assisted engineering workflows** where<br>
-specification, implementation, testing and validation remain reviewable.
+Senior Android Engineer building mobile products with **Kotlin, Jetpack Compose and Kotlin Multiplatform**. I share reference implementations, reusable UI tools and experiments in AI-assisted engineering.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://deiivid.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-navarro-moreno/)
-[![Medium](https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@davidnavarrom3)
-
-</div>
-
----
-
-## Engineering with Codex
-
-I use **Codex as an engineering system**, not as a code generator in isolation.
-
-```text
-Problem → SDD → technical design → TDD → implementation → quality gates → review
-```
-
-- **SDD:** scope, boundaries, acceptance criteria and deliberate trade-offs live with the code.
-- **TDD:** test strategy covers domain logic, state transitions, integration boundaries and Compose UI.
-- **Repository context:** layered `AGENTS.md`, reusable skills and narrow instructions reduce drift and unnecessary context.
-- **Controlled delivery:** small changes, explicit validation and evidence before calling work complete.
-- **AI orchestration:** specialized roles and repeatable workflows for architecture, UI, QA, performance and release.
-
-My goal is not to ship more generated code. It is to make AI-assisted development **predictable, maintainable and technically accountable**.
-
----
-
-## Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected work
 
 ### [Android Clean Architecture Sample](https://github.com/Deiivid/Android-Clean-Architecture-Sample)
 
-<a href="https://github.com/Deiivid/Android-Clean-Architecture-Sample">
-  <img src="https://raw.githubusercontent.com/Deiivid/Android-Clean-Architecture-Sample/main/docs/images/catalog-tour-preview.png" alt="Android Clean Architecture Sample" height="260">
-</a>
+<table><tr><td><img src="https://raw.githubusercontent.com/Deiivid/Android-Clean-Architecture-Sample/main/docs/images/catalog-tour-preview.png" alt="Episode detail screen in the Android sample" width="120"></td><td>
 
-Production-oriented Android reference with feature modules, inward dependency rules, immutable UI state, typed failures, pagination and accessible Compose UI.
+**An Android architecture you can run and inspect.** Feature modules, immutable UI state, typed failures and an accessible Compose UI.
 
-**Proof:** SDD/TDD · 52 JVM tests · 11 Compose tests · CI · Detekt · KtLint · Kover
+**Explore the evidence** · JVM and Compose tests, CI, Detekt, KtLint and coverage reporting.
 
-`Kotlin` `Compose` `Clean Architecture` `Hilt` `Coroutines`
+</td></tr></table>
 
-</td>
-<td width="50%" valign="top">
+### Janus · Personal engineering workspace
+
+<img src="assets/janus-ciudad.png" alt="Janus 3D city with blue and gold districts" width="100%">
 
 ### [AI Context Benchmark](https://github.com/Deiivid/ai-context-benchmark)
 
-<a href="https://github.com/Deiivid/ai-context-benchmark">
-  <img src="https://raw.githubusercontent.com/Deiivid/ai-context-benchmark/main/docs/ai-context-benchmark/assets/scenario-c-login.png" alt="AI Context Benchmark" height="260">
-</a>
-
-Practical Android experiment comparing three ways to provide requirements to an AI agent: Notion/MCP, a pasted specification and versioned local SDD/TDD.
-
-**Result:** measured context cost, reproducible prompts, screenshots and documented trade-offs.
-
-`Codex` `SDD` `TDD` `MCP` `Android`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Kotlin Multiplatform Portfolio](https://github.com/Deiivid/Deiivid.github.io)
-
-<a href="https://deiivid.github.io/">
-  <img src="https://raw.githubusercontent.com/Deiivid/Deiivid.github.io/main/docs/assets/img/web-david.png" alt="Kotlin Multiplatform portfolio" height="210">
-</a>
-
-Responsive portfolio built with Kotlin and Compose Multiplatform for Web/Wasm, published through GitHub Pages.
-
-Includes repository-local Codex context, agent contracts and repeatable architecture, UI, QA and release workflows.
-
-`KMP` `Compose Web` `Wasm` `Codex` `GitHub Actions`
-
-</td>
-<td width="50%" valign="top">
+An Android experiment comparing three ways to give an AI assistant the same requirements. The repository includes reproducible prompts, context measurements and the trade-offs of each approach.
 
 ### [ComposeGlass](https://github.com/Deiivid/Glassmorphism-Compose)
 
-<a href="https://github.com/Deiivid/Glassmorphism-Compose">
-  <img src="https://raw.githubusercontent.com/Deiivid/Glassmorphism-Compose/master/screenshoots/androidGradients.png" alt="ComposeGlass gradients" height="210">
-</a>
+A blur modifier for Jetpack Compose. It uses Android’s native `RenderEffect` on Android 12 and later, with a JNI/C++ implementation for older versions.
 
-Reusable Glassmorphism modifier for Jetpack Compose with native `RenderEffect` on Android 12+ and a custom JNI/C++ blur path for older versions.
+<img src="https://raw.githubusercontent.com/Deiivid/Glassmorphism-Compose/master/screenshoots/androidGradients.png" alt="ComposeGlass across Android versions in light and dark mode" width="500">
 
-`Kotlin` `Jetpack Compose` `RenderEffect` `JNI` `C++`
+### [Kotlin Multiplatform Portfolio](https://deiivid.github.io/)
 
-</td>
-</tr>
-</table>
+A responsive portfolio built with Compose Multiplatform for Web/Wasm and deployed on GitHub Pages. [View the source](https://github.com/Deiivid/Deiivid.github.io).
 
----
+## How I work
 
-## What I focus on
-
-| Mobile engineering | Architecture and quality | AI-assisted delivery |
-| --- | --- | --- |
-| Kotlin, Compose and KMP | Clean Architecture and modularization | Codex workflows and repo context |
-| StateFlow and coroutines | SDD, TDD and ADRs | Skills, agents and MCP |
-| Performance and accessibility | Unit, integration and UI testing | Traceable validation |
-| Android/iOS boundaries | CI, Detekt, KtLint and coverage | Context and token efficiency |
-
----
-
-## Current direction
-
-- Building Android/KMP products with explicit module boundaries and production-grade validation.
-- Exploring local and private AI capabilities for mobile applications.
-- Designing reusable Codex workflows that connect specifications, tests, implementation and review.
-- Turning architectural decisions into evidence that another engineer can inspect and reproduce.
-
-<div align="center">
-
-### Code is the output. Engineering is the system that makes it trustworthy.
-
-</div>
+- **Define the outcome.** Write acceptance criteria and record the architecture decisions that affect the implementation.
+- **Test the behavior.** Cover domain rules, state transitions and user flows with tests suited to each layer.
+- **Make reviews reproducible.** Keep specifications, checks and evidence close to the code, including when I work with AI assistants.
