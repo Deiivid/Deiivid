@@ -1,47 +1,42 @@
-<h1 align="center">David Navarro</h1>
+# David Navarro
 
-<img src="assets/profile-banner.png" alt="Android engineering, software architecture and applied AI" width="100%">
+**Senior Android Engineer · Software Architecture · Applied AI**
 
-<p align="center">
-  <a href="https://deiivid.github.io/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/david-navarro-moreno/">LinkedIn</a> ·
-  <a href="https://medium.com/@davidnavarrom3">Technical writing</a>
-</p>
+I build Android applications with Kotlin and Jetpack Compose, and use Kotlin Multiplatform where sharing code makes sense. My work spans application architecture, accessible interfaces, testing, and tools that make engineering decisions easier to review.
 
-Senior Android Engineer building mobile products with **Kotlin, Jetpack Compose and Kotlin Multiplatform**. I share reference implementations, reusable UI tools and experiments in AI-assisted engineering.
+[Portfolio](https://deiivid.github.io/) · [LinkedIn](https://www.linkedin.com/in/david-navarro-moreno/) · [Technical writing](https://medium.com/@davidnavarrom3)
 
-## Selected work
+## Selected engineering work
 
 ### [Android Clean Architecture Sample](https://github.com/Deiivid/Android-Clean-Architecture-Sample)
 
-<table><tr><td><img src="https://raw.githubusercontent.com/Deiivid/Android-Clean-Architecture-Sample/main/docs/images/catalog-tour-preview.png" alt="Episode detail screen in the Android sample" width="120"></td><td>
+<img src="https://raw.githubusercontent.com/Deiivid/Android-Clean-Architecture-Sample/main/docs/images/catalog-tour-preview.png" alt="Episode detail screen in the Android sample" width="120" align="right">
 
-**An Android architecture you can run and inspect.** Feature modules, immutable UI state, typed failures and an accessible Compose UI.
+A reference Android app that makes architecture decisions visible in working code. Feature modules define the boundaries. Immutable UI state and typed failures make loading, pagination and errors explicit in Compose.
 
-**Explore the evidence** · JVM and Compose tests, CI, Detekt, KtLint and coverage reporting.
+- **Architecture.** Follow a feature from the UI through its domain and data layers, and inspect where dependencies point.
+- **Verification.** Inspect the JVM and Compose tests, CI workflow, Detekt and KtLint configuration, and coverage setup.
 
-</td></tr></table>
+<br clear="all">
 
 ### Janus · Personal engineering workspace
 
-<img src="assets/janus-ciudad.png" alt="Janus 3D city with blue and gold districts" width="100%">
+<img src="assets/janus-oscura.png" alt="Concept illustration of the Janus city in cyan and gold" width="100%">
 
 ### [AI Context Benchmark](https://github.com/Deiivid/ai-context-benchmark)
 
-An Android experiment comparing three ways to give an AI assistant the same requirements. The repository includes reproducible prompts, context measurements and the trade-offs of each approach.
+An Android experiment comparing three ways to give an AI assistant the same requirements: Notion via MCP, a pasted specification, and a versioned specification stored with the code. The repository includes reproducible prompts, context measurements and notes on the trade-offs.
 
 ### [ComposeGlass](https://github.com/Deiivid/Glassmorphism-Compose)
 
-A blur modifier for Jetpack Compose. It uses Android’s native `RenderEffect` on Android 12 and later, with a JNI/C++ implementation for older versions.
+A blur modifier for Jetpack Compose with two rendering paths. It uses native `RenderEffect` on Android 12 and later, and a JNI/C++ blur implementation on older versions. The project shows both paths in light and dark mode.
 
-<img src="https://raw.githubusercontent.com/Deiivid/Glassmorphism-Compose/master/screenshoots/androidGradients.png" alt="ComposeGlass across Android versions in light and dark mode" width="500">
+### [Kotlin Multiplatform Portfolio](https://github.com/Deiivid/Deiivid.github.io)
 
-### [Kotlin Multiplatform Portfolio](https://deiivid.github.io/)
+A responsive site that puts Compose Multiplatform for Web/Wasm into practice, from implementation to deployment on GitHub Pages. [See the live site](https://deiivid.github.io/).
 
-A responsive portfolio built with Compose Multiplatform for Web/Wasm and deployed on GitHub Pages. [View the source](https://github.com/Deiivid/Deiivid.github.io).
+## How I approach a change
 
-## How I work
-
-- **Define the outcome.** Write acceptance criteria and record the architecture decisions that affect the implementation.
-- **Test the behavior.** Cover domain rules, state transitions and user flows with tests suited to each layer.
-- **Make reviews reproducible.** Keep specifications, checks and evidence close to the code, including when I work with AI assistants.
+1. **Make the expected behavior explicit.** Agree on acceptance criteria, including failure and recovery, and record the architecture decisions that affect the change.
+2. **Choose verification that fits the risk.** Test domain rules and state transitions close to the code. Use UI tests and accessibility checks for behavior that users experience directly.
+3. **Leave a reviewable record.** Keep the specification, checks and evidence close to the implementation. I use AI assistants within that workflow so another engineer can trace the result back to the original decision.
